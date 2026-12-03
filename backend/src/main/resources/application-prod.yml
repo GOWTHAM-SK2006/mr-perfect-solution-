@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    show-sql: false
+
+app:
+  cookie:
+    secure: ${COOKIE_SECURE:true}
+    same-site: ${COOKIE_SAME_SITE:None}
+  storage:
+    allow-local-fallback: false
+
+management:
+  endpoint:
+    health:
+      show-details: never

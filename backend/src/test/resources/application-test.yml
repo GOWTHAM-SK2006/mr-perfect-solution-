@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5433/mrperfectcare_test
+    username: postgres
+    password:
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    clean-disabled: false
+
+app:
+  storage:
+    allow-local-fallback: true
+    local-fallback-dir: ./target/test-uploads
+  bootstrap:
+    admin-email: admin-test@mrperfectsolutions.in
+    admin-password: InitialAdminTest@2026!
+  rate-limit:
+    login-max-per-minute: 100
+    complaint-max-per-minute: 100
+    forgot-password-max-per-minute: 100

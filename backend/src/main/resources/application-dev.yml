@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://127.0.0.1:5433/mrperfectcare}
+    username: ${DATABASE_USERNAME:postgres}
+    password: ${DATABASE_PASSWORD:}
+    driver-class-name: org.postgresql.Driver
+
+app:
+  cors:
+    allowed-origins: ${FRONTEND_URL:http://localhost:5173,http://localhost:5175}
+  storage:
+    allow-local-fallback: true
+  bootstrap:
+    admin-email: ${ADMIN_INITIAL_EMAIL:admin@mrperfectsolutions.in}
+    admin-password: ${ADMIN_INITIAL_PASSWORD:TempAdmin@2026!}
